@@ -32,7 +32,7 @@ Data: Life Experience and Community during COVID-19 in the United States (LECC-U
 ======
 * Feng, K., **Laghi, M. M.**, Behrman, J. R., Hannum, E., & Wang, F. (2026).    
 Rising temperatures, shifting population: Changes in children’s ambient heat exposure in China.
-Proceedings of the National Academy of Sciences, 123(45), e2615409123, [https://doi.org/10.1073/pnas.2615409123](https://doi.org/10.1073/pnas.2615409123)    
+_Proceedings of the National Academy of Sciences_, 123(45), e2615409123. [https://doi.org/10.1073/pnas.2615409123](https://doi.org/10.1073/pnas.2615409123)    
 Data: China County-level Population Census; ECMWF Reanalysis v5 (ERA5)
 
 
